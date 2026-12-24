@@ -1,0 +1,30 @@
+# Derleme ciktilari
+Debug/
+Release/
+*.o
+*.d
+*.out
+*.map
+*.obj
+*.bin
+*.hex
+*_linkInfo.xml
+
+# Editorun bu bilgisayara ozel dosyalari
+.theia/
+*.theia-workspace
+.clangd
+.cache/
+.launches/
+.vscode/
+.claude/
+
+# Depoya girmeyecek ders dosyalari ve notlar
+*.zip
+*.pdf
+CLAUDE.md
+
+# Isletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
